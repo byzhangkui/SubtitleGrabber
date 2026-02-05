@@ -1,0 +1,18 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+.env
+
+# Project specific
+images/
+extracted_text.txt
+deduplicate_results.py
